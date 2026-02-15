@@ -23,7 +23,7 @@ export default function UserCard({ user }) {
       </div>
 
       <Link className="user-card__btn" to={`/users/${user.id}`}>
-        Подробнее →
+        Подробнее
       </Link>
     </div>
   );

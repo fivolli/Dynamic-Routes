@@ -26,7 +26,7 @@ export default function UserDetails() {
     <div className="page">
       <div className="page__header page__header--row">
         <h1 className="page__title">User Details</h1>
-        <Link className="back-link" to="/users">← Назад</Link>
+        <Link className="back-link" to="/users">Назад</Link>
       </div>
 
       <div className="details">
